@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom healthcare theme colors */
+:root {
+  --primary-red: #EF4444;
+  --soft-white: #FDFDFD;
+  --light-gray: #F3F4F6;
+  --dark-text: #111827;
+}
+
+/* Base styles */
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, sans-serif;
+  background-color: var(--soft-white);
+  color: var(--dark-text);
+}
+
+#root {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
